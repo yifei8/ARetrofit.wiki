@@ -277,7 +277,7 @@ class InjectClassVisitor extends ClassVisitor {
 ...
 }
 ```
-## 动态代理
+## 三、动态代理
 定义：为其它对象提供一种代理以控制对这个对象的访问控制；在某些情况下，客户不想或者不能直接引用另一个对象，这时候代理对象可以在客户端和目标对象之间起到中介的作用。
 Routerfit.register(Class<T> service) 这里就是采用动态代理的模式，使得ARetrofit的API非常简洁，使用者可以优雅定义出路由接口。关于动态代理的学习难度相对来说还比较小，想了解的同学可以参考这篇文章[java动态代理](https://www.ibm.com/developerworks/cn/java/j-lo-proxy1/index.html)。
 
@@ -349,7 +349,7 @@ public final class Routerfit {
 ```
 这里ServiceMethod是一个非常重要的类，使用了外观模式，主要用于解析方法中的被注解所有信息并保存起来。
 
-## 拦截器链实现
+## 四、拦截器链实现
 本项目中的拦截器链设计，使得使用者可以非常优雅的处理业务逻辑。如下：
 ```
 @Interceptor(priority = 3)
